@@ -1,1 +1,1 @@
-![Marketplace App System Diagram](https://i.imgur.com/DWwHu7I.png)
+### ![Marketplace App System Diagram](https://i.imgur.com/DWwHu7I.png)
